@@ -6,7 +6,7 @@ import { whatsappUrl } from '@/data/site';
 /** Floating WhatsApp chat button (bottom-right on every public page). */
 export default function WhatsAppButton() {
   const pathname = usePathname();
-  if (pathname?.startsWith('/analytics')) return null;
+  if (pathname?.startsWith('/analytics') || pathname?.startsWith('/admin')) return null;
 
   const message = pathname?.startsWith('/products/doott')
     ? "Hi JAQYI! I have a question about Doott."

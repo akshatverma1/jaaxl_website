@@ -13,26 +13,11 @@
 export const MAX_EVENTS = 5000;
 const KEY = 'jaqyi:analytics:events';
 
-const REDIS_URL = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
-const REDIS_TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
+import { hasRedis, redisPipeline } from '@/lib/redis';
 
-export const isPersistent = Boolean(REDIS_URL && REDIS_TOKEN);
+export const isPersistent = hasRedis;
 
 const memoryEvents = []; // newest first
-
-async function redisPipeline(commands) {
-  const res = await fetch(`${REDIS_URL.replace(/\/+$/, '')}/pipeline`, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${REDIS_TOKEN}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(commands),
-    cache: 'no-store',
-  });
-  if (!res.ok) throw new Error(`Redis error ${res.status}`);
-  return res.json();
-}
 
 export async function addEvent(event) {
   if (!isPersistent) {
@@ -49,7 +34,7 @@ export async function addEvent(event) {
 export async function getEvents() {
   if (!isPersistent) return memoryEvents;
   const [result] = await redisPipeline([['LRANGE', KEY, '0', String(MAX_EVENTS - 1)]]);
-  return (result?.result || [])
+  return (result || [])
     .map((raw) => {
       try {
         return JSON.parse(raw);

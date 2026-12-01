@@ -6,5 +6,6 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /analytics
+Disallow: /admin
 
 Sitemap: https://jaqyi.com/sitemap.xml

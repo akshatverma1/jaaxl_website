@@ -22,7 +22,7 @@ export default function AnalyticsTracker() {
   useEffect(() => {
     const onClick = (e) => {
       const a = e.target.closest?.('a[href]');
-      if (!a || window.location.pathname.startsWith('/analytics')) return;
+      if (!a || /^\/(analytics|admin)/.test(window.location.pathname)) return;
       const name = linkEvent(a.getAttribute('href'));
       if (name) track(name, { href: a.href.slice(0, 200) });
     };
@@ -31,8 +31,8 @@ export default function AnalyticsTracker() {
   }, []);
 
   useEffect(() => {
-    // Don't track the analytics dashboard itself
-    if (pathname.startsWith('/analytics')) return;
+    // Don't track the analytics dashboard or admin panel
+    if (pathname.startsWith('/analytics') || pathname.startsWith('/admin')) return;
     // Avoid double-firing on the same path
     if (pathname === lastPath.current) return;
     lastPath.current = pathname;

@@ -22,11 +22,11 @@ function safeEqual(a, b) {
 }
 
 export function proxy(request) {
-  // Protects the /analytics dashboard AND its data endpoint (/analytics/data).
+  // Protects /analytics (+ /analytics/data) and the /admin panel (+ /admin/api/*).
   // The public tracker (POST /api/analytics) is intentionally NOT matched —
   // a 401 + WWW-Authenticate there would show a login popup to every visitor.
   if (!ANALYTICS_USER || !ANALYTICS_PASS) {
-    return new NextResponse('Analytics dashboard is not configured.', { status: 503 });
+    return new NextResponse('Admin login is not configured (set ANALYTICS_USER and ANALYTICS_PASS).', { status: 503 });
   }
 
   const authHeader = request.headers.get('authorization');
@@ -56,5 +56,5 @@ export function proxy(request) {
 }
 
 export const config = {
-  matcher: ['/analytics', '/analytics/:path*'],
+  matcher: ['/analytics', '/analytics/:path*', '/admin', '/admin/:path*'],
 };

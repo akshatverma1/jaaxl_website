@@ -1,0 +1,61 @@
+/* ── JAQYI admin panel ── */
+.adm { --bg:#0b0b0f; --panel:#13131a; --panel2:#1a1a23; --line:rgba(255,255,255,.08); --text:#ececf1; --muted:rgba(236,236,241,.58); --accent:#8b5cf6; --ok:#22c55e; --warn:#f59e0b; --bad:#ef4444;
+  display:flex; min-height:100vh; background:var(--bg); color:var(--text); font-size:14px; }
+.adm a { color:inherit; }
+.adm-side { width:220px; flex-shrink:0; border-right:1px solid var(--line); padding:20px 12px; position:sticky; top:0; height:100vh; display:flex; flex-direction:column; gap:18px; }
+.adm-brand { font-size:20px; font-weight:300; text-decoration:none; padding:0 10px; }
+.adm-brand span { font-size:12px; color:var(--accent); font-weight:500; margin-left:4px; }
+.adm-nav { display:flex; flex-direction:column; gap:2px; }
+.adm-nav-link { display:flex; align-items:center; gap:10px; padding:9px 10px; border-radius:8px; text-decoration:none; color:var(--muted); }
+.adm-nav-link:hover { background:var(--panel); color:var(--text); }
+.adm-nav-link.is-active { background:var(--panel2); color:var(--text); }
+.adm-nav-link--muted { margin-top:auto; }
+.adm-main { flex:1; min-width:0; padding:28px 32px 64px; }
+.adm-h1 { font-size:24px; font-weight:400; margin:0 0 4px; }
+.adm-sub { color:var(--muted); margin:0 0 24px; }
+.adm-row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.adm-between { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:20px; }
+.adm-card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; }
+.adm-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; margin-bottom:20px; }
+.adm-stat b { display:block; font-size:28px; font-weight:300; }
+.adm-stat span { color:var(--muted); font-size:12px; }
+.adm-btn { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:8px; border:1px solid var(--line); background:var(--panel2); color:var(--text); cursor:pointer; font-size:13px; text-decoration:none; white-space:nowrap; }
+.adm-btn:hover:not(:disabled) { border-color:rgba(255,255,255,.25); }
+.adm-btn:disabled { opacity:.45; cursor:not-allowed; }
+.adm-btn--primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+.adm-btn--ok { background:rgba(34,197,94,.15); border-color:rgba(34,197,94,.4); color:#86efac; }
+.adm-btn--danger { color:#fca5a5; border-color:rgba(239,68,68,.35); }
+.adm-btn--sm { padding:5px 10px; font-size:12px; }
+.adm-input, .adm-textarea, .adm-select { width:100%; background:#0f0f15; border:1px solid var(--line); border-radius:8px; color:var(--text); padding:9px 11px; font:inherit; }
+.adm-textarea { min-height:110px; resize:vertical; line-height:1.55; }
+.adm-input:focus, .adm-textarea:focus, .adm-select:focus { outline:none; border-color:var(--accent); }
+.adm-label { display:block; font-size:12px; color:var(--muted); margin:0 0 6px; }
+.adm-field { margin-bottom:14px; }
+.adm-form-grid { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+.adm-table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:12px; }
+.adm-table { width:100%; border-collapse:collapse; }
+.adm-table th, .adm-table td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+.adm-table th { font-size:12px; color:var(--muted); font-weight:500; background:var(--panel); position:sticky; top:0; }
+.adm-table tr:last-child td { border-bottom:0; }
+.adm-table tr.is-selected td { background:rgba(139,92,246,.08); }
+.adm-table tr:hover td { background:rgba(255,255,255,.02); }
+.adm-muted { color:var(--muted); }
+.adm-small { font-size:12px; }
+.adm-pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:var(--panel2); border:1px solid var(--line); white-space:nowrap; }
+.adm-pill--new { color:#93c5fd } .adm-pill--drafted,.adm-pill--followup_drafted { color:#fcd34d }
+.adm-pill--approved,.adm-pill--followup_approved { color:#c4b5fd } .adm-pill--sent,.adm-pill--followed_up { color:#86efac }
+.adm-pill--replied,.adm-pill--won { color:#fff; background:rgba(34,197,94,.3) } .adm-pill--lost,.adm-pill--bounced,.adm-pill--unsubscribed { color:#fca5a5 }
+.adm-alert { padding:12px 14px; border-radius:10px; border:1px solid rgba(245,158,11,.35); background:rgba(245,158,11,.08); color:#fde68a; margin-bottom:16px; }
+.adm-alert--ok { border-color:rgba(34,197,94,.35); background:rgba(34,197,94,.08); color:#bbf7d0; }
+.adm-alert--bad { border-color:rgba(239,68,68,.35); background:rgba(239,68,68,.08); color:#fecaca; }
+.adm-drop { border:1.5px dashed rgba(255,255,255,.18); border-radius:12px; padding:22px; text-align:center; color:var(--muted); cursor:pointer; }
+.adm-drop.is-over { border-color:var(--accent); color:var(--text); }
+.adm-split { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(360px,1fr); gap:20px; align-items:start; }
+.adm-panel-sticky { position:sticky; top:20px; max-height:calc(100vh - 40px); overflow:auto; }
+.adm-brief { white-space:pre-wrap; background:#0f0f15; border:1px solid var(--line); border-radius:8px; padding:10px; max-height:220px; overflow:auto; font-size:12.5px; line-height:1.55; color:var(--muted); }
+.adm-log { font-family:ui-monospace,Menlo,monospace; font-size:12px; background:#0f0f15; border:1px solid var(--line); border-radius:8px; padding:10px; max-height:300px; overflow:auto; }
+.adm-thumb { width:64px; height:40px; object-fit:cover; border-radius:6px; background:#000; }
+.adm-chk { width:16px; height:16px; accent-color:var(--accent); }
+.adm-section-title { font-size:15px; font-weight:500; margin:22px 0 10px; }
+@media (max-width: 1100px) { .adm-split { grid-template-columns:1fr; } .adm-panel-sticky { position:static; max-height:none; } }
+@media (max-width: 760px) { .adm { flex-direction:column; } .adm-side { width:auto; height:auto; position:static; flex-direction:row; align-items:center; overflow-x:auto; padding:12px; } .adm-nav { flex-direction:row; } .adm-nav-link--muted { margin-top:0; } .adm-main { padding:20px 16px; } .adm-form-grid { grid-template-columns:1fr; } }
