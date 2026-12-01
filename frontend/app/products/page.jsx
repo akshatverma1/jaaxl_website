@@ -19,10 +19,10 @@ export const metadata = {
 };
 
 const principles = [
-  { icon: Target, title: 'Real problems first', desc: 'We only build products for problems we have hit ourselves or watched clients struggle with, again and again.' },
+  { icon: Target, title: 'Real problems first', desc: 'We only build products for problems we have hit ourselves or watched other teams struggle with, again and again.' },
   { icon: IndianRupee, title: 'Fair, simple pricing', desc: 'No per-seat traps or credit systems. If a one-time price works, we charge once.' },
   { icon: RefreshCw, title: 'Shipped, then improved', desc: 'Every product is live, used and updated continuously — not a demo that goes stale.' },
-  { icon: ShieldCheck, title: 'Studio-grade engineering', desc: 'The same senior team and standards behind our client work build and run our products.' },
+  { icon: ShieldCheck, title: 'Senior engineering', desc: 'A small senior team with 7+ years of shipping software builds and runs every product.' },
 ];
 
 const schema = {
@@ -68,8 +68,8 @@ export default function ProductsPage() {
           </nav>
           <h1 className="svc-page-title">Software products built by JAQYI</h1>
           <p className="svc-page-subtitle">
-            JAQYI Products is the product arm of JAQYI. We take the craft from years of client work and point it at
-            problems we see everywhere — then build, ship and run the software ourselves.
+            JAQYI is a software product company. We find problems we see everywhere, then build, ship and run the
+            software that solves them ourselves.
           </p>
           <div className="svc-page-trust">
             {['Live products', 'Fair one-time pricing', 'Built in India, used worldwide'].map((t) => (
@@ -156,11 +156,11 @@ export default function ProductsPage() {
       <section className="svc-page-cta">
         <div className="svc-page-container">
           <div className="svc-page-cta-inner">
-            <h2>Need software built for your business instead?</h2>
-            <p>JAQYI Studio builds custom websites, apps, SaaS and AI automation for clients worldwide.</p>
+            <h2>Have a problem that deserves a product?</h2>
+            <p>Tell us what slows you down. The best ideas become JAQYI products.</p>
             <div className="svc-page-cta-btns">
-              <Link href="/services" className="spotlight-btn spotlight-btn--primary">
-                Explore JAQYI Studio <ArrowRight size={18} />
+              <Link href="/#contact" className="spotlight-btn spotlight-btn--primary">
+                Get in touch <ArrowRight size={18} />
               </Link>
             </div>
           </div>

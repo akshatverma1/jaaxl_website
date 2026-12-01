@@ -5,13 +5,13 @@ export const SITE_URL = 'https://jaqyi.com';
 export const company = {
   name: 'JAQYI',
   legalName: 'JAQYI',
-  tagline: 'Software studio & product company',
+  tagline: 'Software product company',
   description:
-    'JAQYI is a software company from Indore, India with two arms: JAQYI Studio builds custom websites, mobile apps, SaaS and AI automation for clients, and JAQYI Products builds our own software — starting with Doott, a B2B contact database.',
+    'JAQYI is a software product company from Indore, India. We build, ship and run our own software that solves real, everyday problems at a fair price — starting with Doott, a B2B contact database.',
   email: 'akshat@jaqyi.com',
   phone: '+91 9109621850',
   whatsapp: '919109621850', // international format, digits only (wa.me)
-  whatsappMessage: "Hi JAQYI! I'd like to discuss a project.",
+  whatsappMessage: "Hi JAQYI! I have a question about your products.",
   // Optional: set NEXT_PUBLIC_BOOKING_URL (Cal.com / Calendly) to show "Book a call" buttons
   bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL || '',
   founder: 'Akshat Verma',
@@ -31,30 +31,6 @@ export const company = {
 export const whatsappUrl = (message = company.whatsappMessage) =>
   `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(message)}`;
 
-/** The two business segments, used on the home page, nav and hubs. */
-export const segments = {
-  studio: {
-    name: 'JAQYI Studio',
-    label: 'Services',
-    href: '/services',
-    headline: 'We build software for your business',
-    description:
-      'Custom websites, mobile apps, SaaS platforms and AI automation — designed, engineered and shipped by a senior team.',
-    points: ['Web & SaaS development', 'iOS, Android & Flutter apps', 'AI agents & automation', 'SaaS co-build for founders'],
-    cta: 'Explore services',
-  },
-  products: {
-    name: 'JAQYI Products',
-    label: 'Products',
-    href: '/products',
-    headline: 'We build software for the world',
-    description:
-      'Our own products that solve real, everyday problems at a fair price. First up: Doott, a searchable B2B contact database.',
-    points: ['Built, owned and run by JAQYI', 'Honest one-time pricing', 'Live, continuously improved', 'First product: Doott'],
-    cta: 'Explore products',
-  },
-};
-
 /** Site-wide Organization + WebSite JSON-LD (rendered in the root layout). */
 export function organizationSchema(products = []) {
   return {
@@ -73,43 +49,21 @@ export function organizationSchema(products = []) {
         address: { '@type': 'PostalAddress', ...company.address },
         areaServed: ['IN', 'US', 'GB', 'AE', 'AU'],
         sameAs: Object.values(company.socials),
-        knowsAbout: [
-          'Web development',
-          'Mobile app development',
-          'SaaS development',
-          'AI automation',
-          'B2B lead generation software',
-        ],
+        knowsAbout: ['Software products', 'SaaS', 'B2B lead generation software', 'B2B contact data'],
         brand: products.map((p) => ({ '@type': 'Brand', name: p.name, url: p.appUrl })),
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
-          name: 'JAQYI services and products',
-          itemListElement: [
-            {
-              '@type': 'OfferCatalog',
-              name: 'JAQYI Studio — Software development services',
-              url: `${SITE_URL}/services`,
-              itemListElement: [
-                { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Web Development', url: `${SITE_URL}/services/web-development` } },
-                { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'App Development', url: `${SITE_URL}/services/app-development` } },
-                { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AI & Automation', url: `${SITE_URL}/services/ai-automation` } },
-              ],
+          name: 'JAQYI Products',
+          url: `${SITE_URL}/products`,
+          itemListElement: products.map((p) => ({
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'SoftwareApplication',
+              '@id': `${SITE_URL}/products/${p.slug}#software`,
+              name: p.name,
+              url: `${SITE_URL}/products/${p.slug}`,
             },
-            {
-              '@type': 'OfferCatalog',
-              name: 'JAQYI Products — Software products',
-              url: `${SITE_URL}/products`,
-              itemListElement: products.map((p) => ({
-                '@type': 'Offer',
-                itemOffered: {
-                  '@type': 'SoftwareApplication',
-                  '@id': `${SITE_URL}/products/${p.slug}#software`,
-                  name: p.name,
-                  url: `${SITE_URL}/products/${p.slug}`,
-                },
-              })),
-            },
-          ],
+          })),
         },
       },
       {

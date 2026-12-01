@@ -1,18 +1,10 @@
 # JAQYI
 
-> JAQYI is a software company based in Indore, India, with two segments: JAQYI Studio, a software development studio that builds custom websites, mobile apps, SaaS platforms and AI automation for businesses in India, the USA and worldwide; and JAQYI Products, which builds and runs JAQYI's own software products. The first product is Doott (doott.jaqyi.com), a B2B contact database with 43.9M+ contacts sold for a one-time ₹179 lifetime price.
+> JAQYI is a software product company based in Indore, India. It builds, ships and runs its own software that solves real, everyday problems at a fair price. JAQYI does not offer custom development or agency services. The first product is Doott (doott.jaqyi.com), a B2B contact database with 43.9M+ contacts sold for a one-time ₹179 lifetime price.
 
-Founder: Akshat Verma. Contact: akshat@jaqyi.com, +91 9109621850. 7+ years of software experience, 50+ projects delivered.
+Founder: Akshat Verma. Contact: akshat@jaqyi.com, +91 9109621850. 7+ years of software experience.
 
-## JAQYI Studio (services)
-
-- [All services](https://jaqyi.com/services): overview of JAQYI Studio's software development services and process
-- [Web development](https://jaqyi.com/services/web-development): websites, web apps, SaaS, ERP/CRM, e-commerce (React, Next.js, Node.js)
-- [App development](https://jaqyi.com/services/app-development): iOS, Android, Flutter, React Native
-- [AI & automation](https://jaqyi.com/services/ai-automation): AI agents, chatbots, workflow automation, lead scraping, ML
-- [Portfolio](https://jaqyi.com/portfolio): case studies of client and in-house projects
-
-## JAQYI Products
+## Products
 
 - [All products](https://jaqyi.com/products): JAQYI's own software products
 - [Doott](https://jaqyi.com/products/doott): B2B contact database and lead generation platform — search 43.9M+ people by job title, city and company, filter to verified emails/phones, unlimited CSV export, ₹179 one-time lifetime access. App: https://doott.jaqyi.com
@@ -21,13 +13,12 @@ Founder: Akshat Verma. Contact: akshat@jaqyi.com, +91 9109621850. 7+ years of so
 
 - [Doott vs Apollo.io](https://jaqyi.com/products/doott/vs/apollo)
 - [Doott vs ZoomInfo](https://jaqyi.com/products/doott/vs/zoominfo)
-- [Website development cost in India](https://jaqyi.com/blog/website-development-cost-india)
-- [Mobile app development cost in India](https://jaqyi.com/blog/mobile-app-development-cost-india)
 - [How to build a B2B lead list in India](https://jaqyi.com/blog/how-to-build-b2b-lead-list-india)
 
 ## Company
 
 - [About](https://jaqyi.com/about)
+- [Our work](https://jaqyi.com/portfolio): software the JAQYI team has built
 - [FAQ](https://jaqyi.com/#faq)
 - [Careers](https://jaqyi.com/careers)
 - [Contact](https://jaqyi.com/#contact)

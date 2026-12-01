@@ -3,7 +3,7 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
-import { projects, projectHref } from '@/data/projects';
+import { projectHref } from '@/data/projects';
 import {
   ArrowUpRight, Play, ExternalLink, Video, Search,
   Github, Filter, X, ChevronDown,
@@ -153,7 +153,8 @@ const PortfolioCard = ({ project, priority = false }) => {
 };
 
 // ── Main page ─────────────────────────────────────────────────────────────
-export default function PortfolioPageClient() {
+/** `projects` is passed in by app/portfolio/page.jsx (managed in /admin/projects). */
+export default function PortfolioPageClient({ projects = [] }) {
   const [activeCategory, setActiveCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
@@ -211,7 +212,7 @@ export default function PortfolioPageClient() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <p className="pf-hero__eyebrow">Project Portfolio</p>
+          <p className="pf-hero__eyebrow">Our Work</p>
           <h1 className="pf-hero__title">Production-Grade Work,<br />Across Every Domain</h1>
           <p className="pf-hero__sub">
             A curated showcase of {projects.length}+ projects across AI, Automation, SaaS, Cloud, and more.
@@ -336,10 +337,10 @@ export default function PortfolioPageClient() {
 
         {/* ── CTA ── */}
         <div className="pf-page-cta">
-          <p className="pf-page-cta__title">Have a project in mind?</p>
-          <p className="pf-page-cta__sub">Let's build something great together.</p>
-          <Link href="/#contact" className="pd-btn pd-btn--primary">
-            Get in Touch <ArrowUpRight size={16} />
+          <p className="pf-page-cta__title">See what we're building now</p>
+          <p className="pf-page-cta__sub">The same team now builds and runs JAQYI's own products.</p>
+          <Link href="/products" className="pd-btn pd-btn--primary">
+            Explore our products <ArrowUpRight size={16} />
           </Link>
         </div>
 

@@ -175,7 +175,7 @@ const Contact = () => {
                 name="subject"
                 value={formData.subject}
                 onChange={handleChange}
-                placeholder="How can we help?"
+                placeholder="e.g. Question about Doott"
                 required
                 disabled={status === 'loading'}
                 className="form-input"
@@ -189,7 +189,7 @@ const Contact = () => {
                 name="message"
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="Tell us about your project..."
+                placeholder="Tell us what you need..."
                 required
                 disabled={status === 'loading'}
                 className="form-textarea"

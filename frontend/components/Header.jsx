@@ -8,7 +8,6 @@ import { Menu, X, ArrowUpRight } from 'lucide-react';
 
 // Real URLs (not bare #hashes) so every link works from every page and is crawlable.
 const navItems = [
-  { name: 'Services', href: '/services', match: '/services' },
   { name: 'Products', href: '/products', match: '/products' },
   { name: 'Work', href: '/portfolio', match: ['/portfolio', '/projects'] },
   { name: 'About', href: '/about', match: '/about' },
@@ -60,8 +59,8 @@ const Header = () => {
               {item.name}
             </Link>
           ))}
-          <Link href="/#contact" className="nav-cta">
-            Start a project <ArrowUpRight size={14} />
+          <Link href="/products/doott" className="nav-cta">
+            Try Doott <ArrowUpRight size={14} />
           </Link>
         </nav>
 

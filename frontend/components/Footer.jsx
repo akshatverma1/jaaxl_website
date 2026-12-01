@@ -3,16 +3,9 @@ import { Linkedin, Twitter, Mail, Phone, MapPin, ArrowUpRight } from 'lucide-rea
 import { company } from '@/data/site';
 import { products } from '@/data/products';
 
-const studioLinks = [
-  { name: 'All Services', href: '/services' },
-  { name: 'Web Development', href: '/services/web-development' },
-  { name: 'App Development', href: '/services/app-development' },
-  { name: 'AI & Automation', href: '/services/ai-automation' },
-  { name: 'Our Work', href: '/portfolio' },
-];
-
 const companyLinks = [
   { name: 'About', href: '/about' },
+  { name: 'Our Work', href: '/portfolio' },
   { name: 'Blog', href: '/blog' },
   { name: 'Careers', href: '/careers' },
   { name: 'FAQ', href: '/#faq' },
@@ -25,12 +18,12 @@ const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-container">
-        <div className="footer-grid footer-grid--5">
+        <div className="footer-grid">
           {/* Company Info */}
           <div className="footer-column">
             <Link href="/" className="footer-brand">JAQYI</Link>
             <p className="footer-tagline">
-              Software studio &amp; product company. We build software for businesses — and for the world.
+              Software product company. We build software that solves real problems, at a fair price.
             </p>
             <div className="footer-socials">
               <a href={company.socials.linkedin} target="_blank" rel="noopener noreferrer" className="footer-social-link" aria-label="JAQYI on LinkedIn">
@@ -41,18 +34,6 @@ const Footer = () => {
               </a>
             </div>
           </div>
-
-          {/* Studio */}
-          <nav className="footer-column" aria-label="JAQYI Studio">
-            <h4 className="footer-heading">JAQYI Studio</h4>
-            <ul className="footer-links">
-              {studioLinks.map((link) => (
-                <li key={link.name}>
-                  <Link href={link.href} className="footer-link">{link.name}</Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
 
           {/* Products */}
           <nav className="footer-column" aria-label="JAQYI Products">

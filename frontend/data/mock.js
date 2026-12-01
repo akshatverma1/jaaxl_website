@@ -2,149 +2,13 @@
 
 export const heroData = {
   company: "JAQYI",
-  badge: "Software Studio + Product Company",
-  tagline: "We build software for businesses — and for the world",
-  description: "JAQYI Studio designs and engineers custom websites, apps, SaaS and AI automation for ambitious companies. JAQYI Products builds our own software that solves real problems — starting with Doott, a 43.9M+ B2B contact database.",
+  badge: "Software Product Company",
+  tagline: "We build software that solves real problems",
+  description: "JAQYI designs, ships and runs its own software products — honest tools at a fair price. Our first product is Doott, a 43.9M+ B2B contact database with lifetime access for a one-time ₹179.",
   cta: {
-    primary: { label: "Build with JAQYI Studio", href: "/services" },
-    secondary: { label: "Explore Doott", href: "/products/doott" }
+    primary: { label: "Explore Doott", href: "/products/doott" },
+    secondary: { label: "All products", href: "/products" }
   }
-};
-
-export const servicesData = {
-  title: "Our Services",
-  subtitle: "Your vision, engineered to perfection",
-  categories: [
-
-    {
-      id: 1,
-      category: "SaaS Co-Build Studio",
-      description: "Have a SaaS idea? We handle 100% of the tech — architecture, development, AI, deployment — so you can focus on the business.",
-      services: [
-        {
-          name: "Product Strategy & Arch",
-          description: "System design, roadmap planning, and tech stack decisions",
-          icon: "Target"
-        },
-        {
-          name: "Full-Stack Development",
-          description: "Robust frontend, backend, database, and auth systems",
-          icon: "Code"
-        },
-        {
-          name: "AI & Automation",
-          description: "OpenAI integrations, copilot flows, and n8n workflows",
-          icon: "Brain"
-        },
-        {
-          name: "SaaS Infrastructure",
-          description: "Multi-tenancy, Stripe billing, and admin dashboards",
-          icon: "Cloud"
-        },
-        {
-          name: "DevOps & Deployment",
-          description: "CI/CD pipelines, staging, and reliable cloud hosting",
-          icon: "Server"
-        },
-        {
-          name: "Post-Launch Retainer",
-          description: "Bug fixes, scaling, and continuous feature iteration",
-          icon: "Activity"
-        }
-      ]
-    },
-    {
-      id: 2,
-      category: "Mobile App Development",
-      description: "Native and cross-platform mobile solutions",
-      services: [
-        {
-          name: "iOS App Development",
-          description: "Beautiful, performant apps for the Apple ecosystem",
-          icon: "Smartphone"
-        },
-        {
-          name: "Android App Development",
-          description: "Scalable Android applications with modern architecture",
-          icon: "Tablet"
-        },
-        {
-          name: "Flutter App Development",
-          description: "Cross-platform apps with stunning UI and native performance",
-          icon: "Layers"
-        },
-        {
-          name: "React Native App Development",
-          description: "Build once, deploy everywhere with React Native",
-          icon: "Code"
-        },
-        {
-          name: "Hybrid App Development",
-          description: "Cost-effective solutions combining web and native technologies",
-          icon: "Grid"
-        },
-        {
-          name: "PWA App Development",
-          description: "Progressive web apps that work offline and feel native",
-          icon: "Globe"
-        }
-      ]
-    },
-    {
-      id: 3,
-      category: "Web Development",
-      description: "Cutting-edge web solutions that scale",
-      services: [
-        {
-          name: "Website Design",
-          description: "Stunning, conversion-focused website designs",
-          icon: "Monitor"
-        },
-        {
-          name: "WordPress Development",
-          description: "Custom WordPress solutions with powerful functionality",
-          icon: "Box"
-        },
-        {
-          name: "SAAS Development",
-          description: "Scalable software-as-a-service platforms",
-          icon: "Cloud"
-        },
-        {
-          name: "ERP Development",
-          description: "Enterprise resource planning systems tailored to your needs",
-          icon: "Database"
-        }
-      ]
-    },
-    {
-      id: 4,
-      category: "AI & Automation",
-      description: "Intelligent solutions for the future",
-      services: [
-        {
-          name: "AI Development",
-          description: "Custom AI solutions that transform your business",
-          icon: "Cpu"
-        },
-        {
-          name: "Machine Learning",
-          description: "Predictive models and intelligent automation",
-          icon: "Brain"
-        },
-        {
-          name: "NLP & Conversational AI",
-          description: "Natural language processing and chatbot development",
-          icon: "MessageSquare"
-        },
-        {
-          name: "Data Analytics",
-          description: "Turn data into actionable insights",
-          icon: "BarChart"
-        }
-      ]
-    }
-  ]
 };
 
 export const portfolioData = {
@@ -293,56 +157,32 @@ export const portfolioData = {
 
 export const aboutData = {
   title: "Make it the best version of what it can be",
-  mission: "JAQYI is a software company with two arms. JAQYI Studio is the high-craft engineering partner ambitious businesses hire to build their websites, apps, SaaS and AI systems. JAQYI Products takes the same craft and points it at problems we see everywhere, shipping our own software like Doott. Client work keeps us sharp; our products keep us honest.",
+  mission: "JAQYI is a software product company. We find problems we see everywhere, then build, ship and run the software that solves them — starting with Doott. Every product is built by a small senior team, priced fairly and improved continuously.",
   values: [
     {
       title: "Quality First",
-      description: "No shortcuts. No compromises. Only work we're proud to sign."
+      description: "No shortcuts. No compromises. Only software we're proud to sign."
     },
     {
-      title: "Innovation Driven",
-      description: "Leveraging cutting-edge technology to solve complex problems."
+      title: "Real Problems First",
+      description: "We build for problems we have hit ourselves, not for trends."
     },
     {
-      title: "Client Focused",
-      description: "Your success is our success. We're partners in growth."
+      title: "Fair Pricing",
+      description: "Honest, simple pricing. No per-seat traps or surprise renewals."
     }
   ],
   stats: [
-    { label: "Projects Delivered", value: "50+" },
-    { label: "Happy Clients", value: "20+" },
+    { label: "Contacts in Doott", value: "43.9M+" },
+    { label: "Projects Shipped", value: "50+" },
     { label: "Team Members", value: "5+" },
-    { label: "Years of Excellence", value: "7+" }
+    { label: "Years Building Software", value: "7+" }
   ]
 };
 
-export const testimonialsData = [
-  {
-    id: 1,
-    name: "Sarah Johnson",
-    role: "CEO, TechStart Inc",
-    content: "JAQYI transformed our vision into reality. Their AI-powered CRM solution has revolutionized how we manage customer relationships. Exceptional work!",
-    avatar: "SJ"
-  },
-  {
-    id: 2,
-    name: "Michael Chen",
-    role: "Founder, E-Shop Pro",
-    content: "The mobile app JAQYI developed exceeded all expectations. Beautiful design, flawless performance, and delivered on time. Highly recommended!",
-    avatar: "MC"
-  },
-  {
-    id: 3,
-    name: "Emily Rodriguez",
-    role: "Marketing Director, HealthCare Plus",
-    content: "Their SEO and digital marketing services doubled our online traffic in just 6 months. The team is knowledgeable, responsive, and results-driven.",
-    avatar: "ER"
-  }
-];
-
 export const contactData = {
-  title: "Let's Build Something Amazing",
-  subtitle: "Ready to transform your ideas into exceptional software? Get in touch.",
+  title: "Get in Touch",
+  subtitle: "Questions about Doott, support, partnerships or a problem you think deserves a product? We'd love to hear from you.",
   email: "akshat@jaqyi.com",
   phone: "+91 9109621850",
   address: "Industrial Estate , Sector-C , Indore , MP , India",

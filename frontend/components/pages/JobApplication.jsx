@@ -29,7 +29,7 @@ const sections = [
     title: 'Sales Background',
     color: '#ffffff',
     fields: [
-      { name: 'techSalesYears', label: 'How many years of sales experience do you have specifically in software, IT services, or digital agencies?', type: 'textarea', rows: 2, required: true },
+      { name: 'techSalesYears', label: 'How many years of sales experience do you have specifically in software, SaaS or data products?', type: 'textarea', rows: 2, required: true },
     ]
   },
   {
@@ -38,8 +38,8 @@ const sections = [
     title: 'JAQYI Knowledge',
     color: '#ffffff',
     fields: [
-      { name: 'serviceVerticals',    label: "From JAQYI's four service verticals, which have you personally sold or worked closely with before? (Digital Marketing / Mobile App Dev / Web Development / AI & Automation)", type: 'textarea', rows: 3, required: true },
-      { name: 'agencyUnderstanding', label: "As a startup, what do you think an agency like JAQYI actually does? Write your own understanding — not a GPT answer or copied research.",                               type: 'textarea', rows: 5, required: true },
+      { name: 'serviceVerticals',    label: "Have you sold SaaS, B2B data or lead-generation tools before? Which ones, to whom, and how?", type: 'textarea', rows: 3, required: true },
+      { name: 'agencyUnderstanding', label: "In your own words, what is Doott and what problem does it solve? Write your own understanding — not a GPT answer or copied research.",                               type: 'textarea', rows: 5, required: true },
     ]
   },
   {
@@ -48,8 +48,8 @@ const sections = [
     title: 'Sales Capability',
     color: '#ffffff',
     fields: [
-      { name: 'endToEndServices', label: "From JAQYI's services, which ones can you handle end-to-end in a sales cycle without leaning on the core team? Also mention any personal network contacts who can support delivery — their name, role, and how they add value.", type: 'textarea', rows: 5, required: true },
-      { name: 'idealCustomer',    label: "Who do you believe is JAQYI's ideal customer? Be specific — industry, company size, decision-maker title, and the exact pain points JAQYI solves better than a freelancer or bigger agency.",                                    type: 'textarea', rows: 4, required: true },
+      { name: 'endToEndServices', label: "Which parts of a product sales cycle (prospecting, demo, objection handling, closing, onboarding) can you handle end-to-end without leaning on the core team? Mention any personal network contacts who could become customers or channel partners.", type: 'textarea', rows: 5, required: true },
+      { name: 'idealCustomer',    label: "Who do you believe is JAQYI's ideal customer? Be specific — industry, company size, decision-maker title, and the exact pain points Doott solves better than Apollo, ZoomInfo or buying a spreadsheet of leads.",                                    type: 'textarea', rows: 4, required: true },
     ]
   },
   {
@@ -58,7 +58,7 @@ const sections = [
     title: 'Market Insight',
     color: '#ffffff',
     fields: [
-      { name: 'boomingServices',  label: "From JAQYI's service list, which do you believe are currently booming in the market right now — and why? Base this on what you've personally observed, not trend reports.", type: 'textarea', rows: 4, required: true },
+      { name: 'boomingServices',  label: "Which customer segments do you believe need a tool like Doott most right now — and why? Base this on what you've personally observed, not trend reports.", type: 'textarea', rows: 4, required: true },
       { name: 'executionMethods', label: 'Which sales and marketing methods can you execute immediately — not just theoretically? (cold email, cold calling, LinkedIn DMs, LinkedIn content, lead funnels, WhatsApp sales, demo closing, referral network, etc.)',        type: 'textarea', rows: 4, required: true },
     ]
   },
@@ -79,8 +79,8 @@ const sections = [
     color: '#ffffff',
     fields: [
       { name: 'lostDeal',   label: 'Describe a real deal you lost. What happened, where did it break down, and what did you learn from it?',                                      type: 'textarea', rows: 4, required: true },
-      { name: 'fiverr',     label: 'A prospect asks: "Why should I hire JAQYI over a cheaper freelancer on Fiverr or Upwork?" — How do you respond?',                             type: 'textarea', rows: 4, required: true },
-      { name: 'inHouseDev', label: "A client says: 'We already have an in-house developer, we don't need an agency.' — How do you handle this?",                                 type: 'textarea', rows: 4, required: true },
+      { name: 'fiverr',     label: 'A prospect asks: "Why should I pay for Doott when I can scrape leads myself or buy a list on Fiverr?" — How do you respond?',                             type: 'textarea', rows: 4, required: true },
+      { name: 'inHouseDev', label: "A prospect says: 'We already pay for Apollo, we don't need another tool.' — How do you handle this?",                                 type: 'textarea', rows: 4, required: true },
     ]
   },
   {
@@ -89,7 +89,7 @@ const sections = [
     title: 'Pitch & Commitment',
     color: '#ffffff',
     fields: [
-      { name: 'pitch',         label: "Do you believe you can confidently sell JAQYI's services? If yes, give a 30-second pitch right now — as if you're on a live sales call.", type: 'textarea', rows: 5, required: true },
+      { name: 'pitch',         label: "Do you believe you can confidently sell JAQYI's products? If yes, give a 30-second pitch for Doott right now — as if you're on a live sales call.", type: 'textarea', rows: 5, required: true },
       { name: 'revenueTarget', label: "What monthly revenue target do you believe you can realistically hit in your first 90 days at JAQYI, and what's your plan to get there?",  type: 'textarea', rows: 5, required: true },
     ]
   },

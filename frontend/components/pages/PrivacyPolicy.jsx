@@ -6,8 +6,8 @@ import { company, jsonLd } from '@/data/site';
 // Keep this in sync with what the site actually does:
 // app/api/chat (OpenRouter), app/api/analytics + lib/analyticsStore (analytics),
 // components/WhatsAppButton, backend/server.js (Gmail, contact & careers forms).
-const LAST_UPDATED = '2026-11-04';
-const LAST_UPDATED_LABEL = 'November 4, 2026';
+const LAST_UPDATED = '2026-12-01';
+const LAST_UPDATED_LABEL = 'December 1, 2026';
 
 const schema = {
   '@context': 'https://schema.org',
@@ -89,18 +89,19 @@ const PrivacyPolicy = () => (
               <a href="#analytics">section 6</a>.
             </li>
             <li>
-              <strong>Client project data:</strong> if you hire us, the business information needed to deliver the
-              work, such as briefs, requirements and access credentials you provide.
+              <strong>Former client project data:</strong> JAQYI no longer takes on client development work. For
+              past engagements we keep the business information that was needed to deliver the work, such as briefs
+              and requirements, only as described in <a href="#retention">section 7</a>.
             </li>
           </ul>
         </Section>
 
         <Section id="use" title="2. How we use your information">
           <ul className="legal-list">
-            <li>To reply to your enquiry and prepare quotes and proposals.</li>
+            <li>To reply to your enquiry, support request or feedback.</li>
             <li>To send you an automatic confirmation that we received your message or application.</li>
             <li>To review job applications and contact candidates.</li>
-            <li>To deliver, support and invoice the services you engage us for.</li>
+            <li>To provide, support and bill for the products you use or buy.</li>
             <li>To understand which pages and features are useful, and improve the website.</li>
             <li>To keep the website secure, prevent spam and abuse, and meet legal obligations.</li>
           </ul>
@@ -173,7 +174,7 @@ const PrivacyPolicy = () => (
           <ul className="legal-list">
             <li>Enquiries (contact form, chat leads, WhatsApp): up to 2 years after our last interaction.</li>
             <li>Job applications: up to 1 year after the role is filled, unless you ask us to delete them sooner.</li>
-            <li>Client project data: for the engagement plus up to 3 years for legal and accounting purposes.</li>
+            <li>Former client project data: up to 3 years after the engagement ended, for legal and accounting purposes.</li>
             <li>Analytics: the most recent 5,000 events only (section 6).</li>
           </ul>
         </Section>
@@ -217,7 +218,7 @@ const PrivacyPolicy = () => (
 
         <Section id="links" title="12. Other websites">
           <p>
-            Our website links to other sites, such as LinkedIn, X, WhatsApp, Doott and live client projects. We are
+            Our website links to other sites, such as LinkedIn, X, WhatsApp, Doott and live projects shown in our work. We are
             not responsible for their privacy practices; please read their policies.
           </p>
         </Section>

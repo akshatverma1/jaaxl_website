@@ -105,7 +105,7 @@ export const products = [
       },
       {
         q: 'Who builds Doott?',
-        a: 'Doott is built and run by JAQYI, a software studio and product company based in Indore, India.',
+        a: 'Doott is built and run by JAQYI, a software product company based in Indore, India.',
       },
     ],
     keywords: [

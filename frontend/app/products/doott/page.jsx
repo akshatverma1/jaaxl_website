@@ -300,21 +300,21 @@ export default function DoottPage() {
         </div>
       </section>
 
-      {/* Cross-link to studio */}
+      {/* Closing CTA */}
       <section className="svc-page-cta">
         <div className="svc-page-container">
           <div className="svc-page-cta-inner">
             <h2>Built by JAQYI</h2>
             <p>
-              Doott is engineered by the same team behind JAQYI Studio. Need a data platform, lead-gen automation or a
-              custom SaaS of your own? We build those for clients too.
+              Doott is built and run by JAQYI, a software product company from Indore, India. See what else we are
+              building.
             </p>
             <div className="svc-page-cta-btns">
               <a href={p.appUrl} className="spotlight-btn spotlight-btn--primary" target="_blank" rel="noopener">
                 Try Doott <ArrowUpRight size={18} />
               </a>
-              <Link href="/services/ai-automation" className="spotlight-btn spotlight-btn--ghost">
-                AI &amp; automation services <ArrowRight size={18} />
+              <Link href="/products" className="spotlight-btn spotlight-btn--ghost">
+                All JAQYI products <ArrowRight size={18} />
               </Link>
             </div>
           </div>

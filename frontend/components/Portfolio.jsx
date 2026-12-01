@@ -3,7 +3,7 @@ import React, { useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { projects as allProjects, projectHref } from '@/data/projects';
+import { projectHref } from '@/data/projects';
 import { ArrowUpRight, Play, ExternalLink, Video } from 'lucide-react';
 import MobileSlider from '@/components/ui/MobileSlider';
 import GlimmeringMap from '@/components/GlimmeringMap';
@@ -201,7 +201,8 @@ const ProjectCardMobile = ({ project }) => (
 );
 
 /** ── Main Portfolio Section ─────────────────────────────────────────── */
-const Portfolio = () => {
+/** `projects` is passed in by the server page (managed in /admin/projects). */
+const Portfolio = ({ projects: allProjects = [] }) => {
   // Video projects shown first
   const videoProjects = allProjects.filter((p) => p.hasVideo);
   // Show top 4 non-video projects on the homepage
@@ -265,7 +266,7 @@ const Portfolio = () => {
         {/* ── View Full Portfolio CTA ── */}
         <div className="portfolio-cta">
           <Link href="/portfolio" className="portfolio-cta__btn">
-            View Full Portfolio
+            See All Our Work
             <ArrowUpRight size={18} />
           </Link>
           <p className="portfolio-cta__sub">35+ projects · AI agents · SaaS · scrapers · mobile apps</p>

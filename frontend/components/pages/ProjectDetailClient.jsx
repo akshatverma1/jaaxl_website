@@ -39,7 +39,7 @@ export default function ProjectDetailClient({ project }) {
         <nav className="pd-breadcrumb page-breadcrumb" aria-label="Breadcrumb">
           <Link href="/" className="pd-bread-link">Home</Link>
           <ChevronRight size={14} className="pd-bread-sep" />
-          <Link href="/portfolio" className="pd-bread-link">Portfolio</Link>
+          <Link href="/portfolio" className="pd-bread-link">Our Work</Link>
           <ChevronRight size={14} className="pd-bread-sep" />
           <span className="pd-bread-current">{project.name}</span>
         </nav>
@@ -89,9 +89,6 @@ export default function ProjectDetailClient({ project }) {
                   <Play size={16} /> Watch Full Demo
                 </a>
               )}
-              <Link href="/#contact" className="pd-btn pd-btn--ghost">
-                Request Demo
-              </Link>
             </div>
           </motion.div>
 
@@ -143,7 +140,7 @@ export default function ProjectDetailClient({ project }) {
                 <div className="pd-no-media-inner">
                   <Cpu size={36} className="pd-no-media-icon" />
                   <p className="pd-no-media-title">{project.name}</p>
-                  <span className="pd-no-media-sub">Contact us for a live demo</span>
+                  <span className="pd-no-media-sub">Built by the JAQYI team</span>
                 </div>
               </div>
             )}
@@ -244,10 +241,10 @@ export default function ProjectDetailClient({ project }) {
 
             {/* CTA card */}
             <div className="pd-cta-card">
-              <p className="pd-cta-title">Interested in this project?</p>
-              <p className="pd-cta-sub">Reach out and we'll set up a walkthrough.</p>
-              <Link href="/#contact" className="pd-btn pd-btn--primary pd-btn--full">
-                Get in Touch
+              <p className="pd-cta-title">See what we're building now</p>
+              <p className="pd-cta-sub">The same team now builds and runs JAQYI's own products.</p>
+              <Link href="/products" className="pd-btn pd-btn--primary pd-btn--full">
+                Explore our products
               </Link>
             </div>
           </div>
@@ -256,7 +253,7 @@ export default function ProjectDetailClient({ project }) {
         {/* ── Back ── */}
         <div className="pd-footer-nav">
           <Link href="/portfolio" className="pd-btn pd-btn--ghost">
-            <ArrowLeft size={16} /> Back to Portfolio
+            <ArrowLeft size={16} /> Back to Our Work
           </Link>
           <Link href="/" className="pd-btn pd-btn--ghost">
             JAQYI Home

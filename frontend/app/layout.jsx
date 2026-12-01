@@ -9,26 +9,23 @@ import { products } from '@/data/products';
 export const metadata = {
   metadataBase: new URL('https://jaqyi.com'),
   title: {
-    default: 'JAQYI | Software Studio & Product Company — Web, App, AI & Doott',
+    default: 'JAQYI | Software Product Company — Makers of Doott',
     template: '%s | JAQYI',
   },
   description:
-    'JAQYI builds software two ways: JAQYI Studio delivers custom web development, mobile apps, SaaS and AI automation for businesses in India and the USA, and JAQYI Products builds our own software — starting with Doott, a 43.9M+ B2B contact database.',
+    'JAQYI is a software product company from India. We build and run our own software that solves real problems at a fair price — starting with Doott, a 43.9M+ B2B contact database.',
   applicationName: 'JAQYI',
   authors: [{ name: company.founder }],
   creator: 'JAQYI',
   publisher: 'JAQYI',
   keywords: [
     'JAQYI',
-    'software company india',
     'software product company india',
-    'web development company india',
-    'app development company',
-    'AI automation agency',
-    'SaaS development',
+    'SaaS products india',
     'Doott',
     'B2B contact database',
-    'software studio indore',
+    'B2B lead generation tool',
+    'software company indore',
   ],
   openGraph: {
     type: 'website',

@@ -15,6 +15,11 @@ const nextConfig = {
         permanent: true,
       })),
       { source: '/projects/doott', destination: '/products/doott', permanent: true },
+      // Dec 2026: JAQYI became a product-only company — the services pages and service-pricing posts are gone
+      { source: '/services', destination: '/products', permanent: true },
+      { source: '/services/:path*', destination: '/products', permanent: true },
+      { source: '/blog/website-development-cost-india', destination: '/blog', permanent: true },
+      { source: '/blog/mobile-app-development-cost-india', destination: '/blog', permanent: true },
     ];
   },
   images: {
@@ -26,6 +31,11 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'doott.jaqyi.com',
+      },
+      {
+        // project images uploaded from /admin (Vercel Blob)
+        protocol: 'https',
+        hostname: '*.public.blob.vercel-storage.com',
       },
     ],
     formats: ['image/avif', 'image/webp'],

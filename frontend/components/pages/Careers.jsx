@@ -9,8 +9,8 @@ const careersSchema = {
   "@type": "WebPage",
   "@id": "https://jaqyi.com/careers/#webpage",
   "url": "https://jaqyi.com/careers",
-  "name": "Careers at JAQYI | Join Our Software Development Team",
-  "description": "Join JAQYI — a creative software studio. We are hiring talented professionals for web development, AI, and sales roles in India.",
+  "name": "Careers at JAQYI | Join a Software Product Company",
+  "description": "Join JAQYI — a software product company. We are hiring talented professionals for engineering and sales roles in India.",
   "isPartOf": { "@id": "https://jaqyi.com/#website" },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -47,7 +47,7 @@ const openRoles = [
     location: 'Remote',
     type: 'Full-time',
     badge: 'Hiring Now',
-    description: 'Hunt, pitch, and close high-value digital and software service deals with SMBs and enterprises globally. Own the entire sales cycle.'
+    description: 'Find, pitch and close customers for Doott and future JAQYI products — sales teams, founders, recruiters and agencies. Own the entire sales cycle.'
   }
 ];
 

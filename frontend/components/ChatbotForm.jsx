@@ -69,7 +69,7 @@ const ChatbotForm = () => {
     setStarted(true);
 
     const greeting =
-      "Hi there! 👋 I'm JAQYI's AI assistant. Ask me about building software with JAQYI Studio, or about our product Doott (43.9M+ B2B contacts). What can I help you with today?";
+      "Hi there! 👋 I'm JAQYI's AI assistant. Ask me anything about Doott (43.9M+ B2B contacts) or the other products JAQYI is building. What can I help you with today?";
 
     setMessages([{ from: "bot", text: greeting }]);
     setChatHistory([{ role: "assistant", content: greeting }]);
@@ -179,7 +179,7 @@ const ChatbotForm = () => {
       // Second question: stop chat, show contact form immediately
       setIsStreaming(true);
       setTimeout(() => {
-        const contactMsg = "I'd love to connect you with our team for a more detailed discussion! Could you share your contact details below so we can reach out with a tailored proposal?";
+        const contactMsg = "I'd love to connect you with our team for a more detailed discussion! Could you share your contact details below so someone can get back to you?";
         setMessages((prev) => [...prev, { from: "bot", text: contactMsg }]);
         setChatHistory((prev) => [...prev, { role: "assistant", content: contactMsg }]);
         setShowContactForm(true);
@@ -252,7 +252,7 @@ const ChatbotForm = () => {
 
     // Tell the AI that contact was submitted
     const thankYou =
-      "🎉 Thank you! I've sent your details to our team. Someone from JAQYI will reach out within 24 hours with a tailored proposal. Looking forward to working with you!";
+      "🎉 Thank you! I've sent your details to our team. Someone from JAQYI will get back to you within 24 hours.";
     setMessages((prev) => [...prev, { from: "bot", text: thankYou }]);
     setChatHistory((prev) => [
       ...prev,
@@ -343,7 +343,7 @@ const ChatbotForm = () => {
                   </>
                 ) : (
                   <>
-                    <Send size={14} /> Get My Proposal
+                    <Send size={14} /> Send my details
                   </>
                 )}
               </button>
@@ -367,7 +367,7 @@ const ChatbotForm = () => {
                 className="cb-text-input"
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
-                placeholder="Ask about our services or Doott…"
+                placeholder="Ask about Doott or our products…"
                 disabled={isStreaming}
               />
               <button

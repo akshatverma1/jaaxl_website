@@ -1,20 +1,20 @@
 import Link from 'next/link';
 import {
-  ArrowRight, ArrowUpRight, ShieldCheck, Lightbulb, Users, Eye, Target, MapPin, Globe2, Handshake, Linkedin,
+  ArrowRight, ArrowUpRight, ShieldCheck, Lightbulb, Users, Eye, Target, MapPin, Globe2, Rocket, Linkedin,
 } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { SITE_URL, company, segments, whatsappUrl, jsonLd } from '@/data/site';
+import { SITE_URL, company, whatsappUrl, jsonLd } from '@/data/site';
 import { getProduct } from '@/data/products';
 
 export const metadata = {
-  title: 'About JAQYI — Software Studio & Product Company in Indore, India',
+  title: 'About JAQYI — Software Product Company in Indore, India',
   description:
-    'JAQYI is a software company founded by Akshat Verma in Indore, India. JAQYI Studio builds custom web, mobile, SaaS and AI software for clients worldwide; JAQYI Products builds our own software, starting with Doott.',
+    'JAQYI is a software product company founded by Akshat Verma in Indore, India. We build, ship and run our own software that solves real problems at a fair price, starting with Doott.',
   alternates: { canonical: `${SITE_URL}/about` },
   openGraph: {
     title: 'About JAQYI',
-    description: 'A software studio and product company from Indore, India.',
+    description: 'A software product company from Indore, India.',
     url: `${SITE_URL}/about`,
   },
 };
@@ -22,14 +22,14 @@ export const metadata = {
 const values = [
   { icon: ShieldCheck, title: 'Quality first', desc: 'No throwaway work and no cutting corners. We only ship what we are proud to sign.' },
   { icon: Lightbulb, title: 'Innovation driven', desc: 'AI, automation and modern stacks where they genuinely help — not as buzzwords.' },
-  { icon: Users, title: 'Client focused', desc: 'Your goals set the plan. We explain trade-offs in plain language and build for your users.' },
-  { icon: Eye, title: 'Radical transparency', desc: 'Clear quotes, weekly progress, working demos every two weeks. No surprises.' },
-  { icon: Target, title: 'Ownership mindset', desc: 'We treat every product — yours or ours — as if our name is on it. Because it is.' },
+  { icon: Users, title: 'User focused', desc: 'Real users set the roadmap. We talk to the people who use our products and build what they actually need.' },
+  { icon: Eye, title: 'Radical transparency', desc: 'Simple, honest pricing. No per-seat traps, no hidden limits, no surprise renewals.' },
+  { icon: Target, title: 'Ownership mindset', desc: 'We build, ship and run every product ourselves. Our name is on it, so we keep improving it.' },
 ];
 
 const stats = [
-  ['50+', 'Projects delivered'],
-  ['20+', 'Happy clients'],
+  ['43.9M+', 'Contacts in Doott'],
+  ['50+', 'Projects shipped'],
   ['7+', 'Years building software'],
   ['5+', 'Core team members'],
 ];
@@ -78,8 +78,8 @@ export default function AboutPage() {
           </nav>
           <h1 className="svc-page-title">We build software that earns trust</h1>
           <p className="svc-page-subtitle">
-            JAQYI is a software company from Indore, India. We build for clients through JAQYI Studio, and for
-            everyone through JAQYI Products. Same team, same standards, two ways to make software that matters.
+            JAQYI is a software product company from Indore, India. We find problems we see everywhere, then build,
+            ship and run the software that solves them, at a price that is fair.
           </p>
         </div>
       </section>
@@ -101,8 +101,8 @@ export default function AboutPage() {
                 contact database for a one-time price — the kind of tool we wanted for ourselves.
               </p>
               <p className="product-prose">
-                Today JAQYI is both: a studio that builds your software, and a product company that ships its own.
-                Client work keeps us sharp. Our products keep us honest.
+                Today JAQYI is a product company. We have stopped taking client work so the whole team can focus on
+                building, running and improving our own products.
               </p>
             </div>
             <div className="svc-page-why-stats">
@@ -117,22 +117,18 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Two arms */}
+      {/* What we make */}
       <section className="svc-page-section svc-page-section--alt">
         <div className="svc-page-container">
           <div className="section-header">
-            <h2 className="section-title">One company, two arms</h2>
+            <h2 className="section-title">What we make</h2>
           </div>
-          <div className="segments-grid">
-            {Object.entries(segments).map(([key, seg]) => (
-              <Link key={key} href={seg.href} className={`segment-card segment-card--${key === 'studio' ? 'studio about-seg-light' : 'products'}`}>
-                <span className="segment-card__label">{seg.name}</span>
-                <h3 className="segment-card__title">{seg.headline}</h3>
-                <p className="segment-card__desc">{seg.description}</p>
-                <span className="segment-card__cta">{seg.cta} <ArrowRight size={18} /></span>
-              </Link>
-            ))}
-          </div>
+          <Link href={`/products/${doott.slug}`} className="segment-card segment-card--products">
+            <span className="segment-card__label">JAQYI Products · {doott.status}</span>
+            <h3 className="segment-card__title">{doott.name}: {doott.headline}</h3>
+            <p className="segment-card__desc">{doott.summary}</p>
+            <span className="segment-card__cta">Explore {doott.name} <ArrowRight size={18} /></span>
+          </Link>
         </div>
       </section>
 
@@ -169,8 +165,8 @@ export default function AboutPage() {
                 <p className="about-founder__role">Founder, JAQYI</p>
               </div>
               <p className="product-prose">
-                Akshat founded JAQYI to prove that a small, senior team can out-build large agencies — and then
-                turned that same craft toward products of our own.
+                Akshat founded JAQYI to prove that a small, senior team can build software that outperforms tools
+                from much larger companies, and sell it at a price people can actually afford.
               </p>
               <div className="about-founder__links">
                 <a href={company.socials.linkedin} target="_blank" rel="noopener noreferrer"><Linkedin size={16} /> JAQYI on LinkedIn</a>
@@ -180,8 +176,8 @@ export default function AboutPage() {
             <div className="about-facts">
               {[
                 { icon: MapPin, title: 'Headquarters', desc: 'Industrial Estate, Sector-C, Indore, Madhya Pradesh, India' },
-                { icon: Globe2, title: 'Remote-first, global', desc: 'Clients across India, the USA, UK, UAE, Australia and Europe — we align to your timezone.' },
-                { icon: Handshake, title: 'Ways to work with us', desc: 'Fixed-price projects, monthly retainers, and SaaS co-build partnerships (equity + build or revenue share) for founders.' },
+                { icon: Globe2, title: 'Remote-first, global', desc: 'A remote-first team building products used in India, the USA and beyond.' },
+                { icon: Rocket, title: 'What we build', desc: 'Our own software products. First up: Doott, a 43.9M+ B2B contact database. More are in the lab.' },
               ].map((f) => (
                 <div key={f.title} className="about-fact">
                   <f.icon size={20} />
@@ -199,10 +195,13 @@ export default function AboutPage() {
       <section className="svc-page-cta">
         <div className="svc-page-container">
           <div className="svc-page-cta-inner">
-            <h2>Let&apos;s build something together</h2>
-            <p>Tell us about your project, or come work with us.</p>
+            <h2>Try what we build</h2>
+            <p>Start with Doott, ask us anything, or come work with us.</p>
             <div className="svc-page-cta-btns">
-              <a href={whatsappUrl()} className="spotlight-btn spotlight-btn--primary" target="_blank" rel="noopener noreferrer">
+              <Link href="/products/doott" className="spotlight-btn spotlight-btn--primary">
+                Explore Doott <ArrowRight size={18} />
+              </Link>
+              <a href={whatsappUrl()} className="spotlight-btn spotlight-btn--ghost" target="_blank" rel="noopener noreferrer">
                 Chat on WhatsApp <ArrowUpRight size={18} />
               </a>
               {company.bookingUrl && (

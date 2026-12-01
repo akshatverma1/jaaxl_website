@@ -6,9 +6,9 @@ import { posts } from '@/data/posts';
 import { SITE_URL, jsonLd } from '@/data/site';
 
 export const metadata = {
-  title: 'Blog — Software, App & Lead Generation Guides',
+  title: 'Blog — B2B Lead Generation & Sales Guides',
   description:
-    'Practical guides from JAQYI on website and app development costs in India, SaaS, AI automation and B2B lead generation.',
+    'Practical guides from JAQYI on B2B lead generation, building prospect lists and getting more from contact data.',
   alternates: { canonical: `${SITE_URL}/blog` },
 };
 

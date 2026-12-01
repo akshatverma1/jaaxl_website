@@ -1,20 +1,21 @@
+import { getPublicProjects } from '@/lib/projects';
 import PortfolioPageClient from '@/components/pages/PortfolioPageClient';
 
 export const metadata = {
-  title: 'Portfolio — Production-Grade Projects in AI, SaaS & More',
-  description: 'A curated showcase of production-grade projects by JAQYI across AI agents, automation, SaaS, cloud, FinTech, and more. 35+ live projects with full tech stacks.',
+  title: 'Our Work — Software Built by JAQYI',
+  description: 'A showcase of software the JAQYI team has built across AI agents, automation, SaaS, cloud and more — the engineering behind our products.',
   alternates: { canonical: 'https://jaqyi.com/portfolio' },
   keywords: [
-    'JAQYI portfolio', 'AI agents portfolio', 'SaaS projects', 'web development portfolio',
-    'automation projects', 'cloud projects', 'FinTech projects', 'software agency portfolio',
+    'JAQYI work', 'JAQYI projects', 'AI agents', 'SaaS projects', 'automation projects', 'cloud projects',
   ],
   openGraph: {
-    title: 'Portfolio | JAQYI — Production-Grade Projects',
-    description: 'Explore 35+ production-grade projects by JAQYI across AI, Automation, SaaS, Cloud, and FinTech.',
+    title: 'Our Work | JAQYI',
+    description: 'Software the JAQYI team has built across AI, automation, SaaS and cloud.',
     url: 'https://jaqyi.com/portfolio',
   },
 };
 
-export default function PortfolioPage() {
-  return <PortfolioPageClient />;
+export default async function PortfolioPage() {
+  const projects = await getPublicProjects();
+  return <PortfolioPageClient projects={projects} />;
 }
